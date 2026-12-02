@@ -7,6 +7,8 @@ public class Main
 		 */
 		new D1().getAns();
 		
+			System.out.println("----------");
+		
 		/*
 		 * DAY 2
 		 */

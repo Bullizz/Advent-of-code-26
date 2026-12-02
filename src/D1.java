@@ -57,6 +57,12 @@ public class D1
 		for(int j = 0; j < 3; j++)
 			prod *= hashArr[j][0];
 		
-		System.out.println("D1 ans: " + prod);
+		System.out.println("D1 ans 1: " + prod);
+		
+		prod = 1;
+		for(int k = 1; k <= 3; k++)
+			prod *= hashArr[hashSz - k][0];
+		
+		System.out.println("D1 ans 2: " + prod);
 	}
 }
