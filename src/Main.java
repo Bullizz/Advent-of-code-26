@@ -13,5 +13,6 @@ public class Main
 		 * DAY 2
 		 */
 		new D2().getAns();
+			System.out.println("----------");
 	}
 }
